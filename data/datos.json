@@ -1,0 +1,1362 @@
+{
+ "meta": {
+  "version": 1,
+  "verificado_el": "2026-11-27",
+  "zona_horaria": "America/Chicago",
+  "aviso": {
+   "es": "NOVO DEALS no está afiliado con ninguna de estas tiendas ni organizaciones. Los datos se toman de sus páginas públicas y pueden cambiar sin aviso.",
+   "en": "NOVO DEALS is not affiliated with any of these stores or organizations. Data comes from their public pages and may change without notice."
+  }
+ },
+ "estados": {
+  "oficial": {
+   "es": "Verificado en la fuente oficial",
+   "en": "Verified on the official source"
+  },
+  "tercero": {
+   "es": "De tercero",
+   "en": "Third-party"
+  },
+  "pendiente": {
+   "es": "Pendiente de verificar",
+   "en": "Pending verification"
+  }
+ },
+ "fuentes": {
+  "gw_tiendas": {
+   "nombre": "Goodwill Central Texas: tiendas y descuento Hero Tuesday",
+   "url": "https://www.goodwillcentraltexas.org/retail-stores/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "gw_sales": {
+   "nombre": "Goodwill Central Texas: descuentos semanales",
+   "url": "https://www.goodwillcentraltexas.org/retail-stores/sales/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "gw_bf": {
+   "nombre": "Goodwill Central Texas: Black Friday 2026",
+   "url": "https://www.goodwillcentraltexas.org/black-friday/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "tt_weekly": {
+   "nombre": "Texas Thrift: Weekly Savings",
+   "url": "https://texasthrift.com/weekly-savings/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "tt_faq": {
+   "nombre": "Texas Thrift: FAQ",
+   "url": "https://texasthrift.com/faq/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "tt_austin": {
+   "nombre": "Texas Thrift: tienda de Austin",
+   "url": "https://texasthrift.com/austin/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "tt_alerts": {
+   "nombre": "Texas Thrift: alertas de ventas",
+   "url": "https://texasthrift.com/sale-alerts/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "th_loc": {
+   "nombre": "Thrift Town: tienda de Austin",
+   "url": "https://thrifttownstores.com/locations/thrift-town-austin-texas/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "th_deals": {
+   "nombre": "Thrift Town: promociones y días de descuento",
+   "url": "https://thrifttownstores.com/best-days-for-thrift-store-deals/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27",
+   "nota": "Aclara que las promociones pueden variar por tienda."
+  },
+  "sa_tiendas": {
+   "nombre": "Salvation Army Austin: tiendas familiares",
+   "url": "https://salvationarmyaustin.org/texas-austin/familystore/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "sa_yelp": {
+   "nombre": "Respuesta de la gerencia de The Salvation Army en Yelp",
+   "url": "https://www.yelp.com/questions/the-salvation-army-thrift-store-and-donation-center-what-days-are-sale-days/ahI2Lr_6XNLA3TuddmzZvQ",
+   "tipo": "tercero",
+   "consultada": "2026-11-27",
+   "nota": "Respuesta de la gerencia publicada en Yelp, no en el sitio de la organización."
+  },
+  "hb_loc": {
+   "nombre": "Austin Habitat for Humanity: ubicaciones de ReStore",
+   "url": "https://austinhabitat.org/restore/locations/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "hb_rewards": {
+   "nombre": "ReStore: ReStore Rewards y días de descuento",
+   "url": "https://shopaustinrestore.com/blogs/restore-news/unlock-savings-with-restore-rewards",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "hb_restyle": {
+   "nombre": "ReStore: ReStyle Monday hasta fin de 2026",
+   "url": "https://shopaustinrestore.com/blogs/restore-news/restyle-monday-extended-through-the-end-of-2026",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "hb_3days": {
+   "nombre": "ReStore: Three Days of Deals (Black Friday a Cyber Monday)",
+   "url": "https://shopaustinrestore.com/blogs/restore-news/three-days-of-deals-that-build-homes-at-austin-habitat-restore-1",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "apa_thrift": {
+   "nombre": "Austin Pets Alive!: tiendas APA! Thrift",
+   "url": "https://www.austinpetsalive.org/shop/thrift",
+   "tipo": "oficial",
+   "consultada": "2026-11-27",
+   "nota": "El horario de lunes a jueves aparece escrito como 11PM–6PM, probablemente un error de la página."
+  },
+  "apa_2sat": {
+   "nombre": "Austin Pets Alive!: Second Chance Saturdays",
+   "url": "https://www.austinpetsalive.org/events/second-chance-saturdays-at-apa-thrift",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "apa_kut": {
+   "nombre": "KUT 90.5: APA! Thrift (agosto de 2025)",
+   "url": "https://www.kut.org/life-arts/2025-08-04/get-involved-spotlight-austin-pets-alive-thrift",
+   "tipo": "tercero",
+   "consultada": "2026-11-27"
+  },
+  "sv_tx": {
+   "nombre": "Savers: tiendas de Texas y Senior Tuesday",
+   "url": "https://stores.savers.com/tx/",
+   "tipo": "oficial",
+   "consultada": "2026-11-27"
+  },
+  "sv_pdf": {
+   "nombre": "Savers: lista de tiendas (PDF sin fecha)",
+   "url": "https://assets.savers.com/images/SaversFamilyofThriftLocations.pdf",
+   "tipo": "oficial",
+   "consultada": "2026-11-27",
+   "nota": "PDF sin fecha; el localizador de Texas no mostró tiendas de Austin al consultarlo."
+  }
+ },
+ "operadores": {
+  "goodwill": {
+   "nombre": "Goodwill Central Texas",
+   "web": "https://www.goodwillcentraltexas.org/",
+   "sin_afiliacion": true,
+   "alertas": [
+    {
+     "titulo": {
+      "es": "Boletín por correo (formulario al pie del sitio)",
+      "en": "Email newsletter (form at the bottom of the site)"
+     },
+     "url": "https://www.goodwillcentraltexas.org/retail-stores/",
+     "fuente": "gw_tiendas"
+    },
+    {
+     "titulo": {
+      "es": "Instagram @austingoodwill",
+      "en": "Instagram @austingoodwill"
+     },
+     "url": "https://instagram.com/austingoodwill",
+     "fuente": "gw_tiendas"
+    },
+    {
+     "titulo": {
+      "es": "Facebook de Goodwill Central Texas",
+      "en": "Goodwill Central Texas on Facebook"
+     },
+     "url": "https://www.facebook.com/GoodwillCentralTexas/",
+     "fuente": "gw_tiendas"
+    }
+   ],
+   "notas": {
+    "es": "Los descuentos semanales aplican en tiendas y centros de donación, no en los Outlets. El color de la etiqueta del miércoles se anuncia con carteles en la tienda.",
+    "en": "Weekly discounts apply at retail stores and donation centers, not at Outlets. Wednesday's tag color is posted on signs in store."
+   }
+  },
+  "texasthrift": {
+   "nombre": "Texas Thrift",
+   "web": "https://texasthrift.com/austin/",
+   "alertas": [
+    {
+     "titulo": {
+      "es": "Alertas por SMS: envía DEALS al 23049",
+      "en": "SMS alerts: text DEALS to 23049"
+     },
+     "url": "https://texasthrift.com/sale-alerts/",
+     "fuente": "tt_alerts"
+    },
+    {
+     "titulo": {
+      "es": "Lista de correo (texasthrift.com/sale-alerts)",
+      "en": "Email list (texasthrift.com/sale-alerts)"
+     },
+     "url": "https://texasthrift.com/sale-alerts/",
+     "fuente": "tt_alerts"
+    },
+    {
+     "titulo": {
+      "es": "Instagram @texasthrift",
+      "en": "Instagram @texasthrift"
+     },
+     "url": "https://www.instagram.com/texasthrift",
+     "fuente": "tt_alerts"
+    },
+    {
+     "titulo": {
+      "es": "Facebook de Texas Thrift",
+      "en": "Texas Thrift on Facebook"
+     },
+     "url": "https://www.facebook.com/texasthrift",
+     "fuente": "tt_alerts"
+    }
+   ],
+   "notas": {
+    "es": "Los descuentos no se pueden combinar: se aplica el mayor. Se pide identificación. Todas las ventas son finales.",
+    "en": "Discounts cannot be combined: the larger one applies. ID is required. All sales are final."
+   }
+  },
+  "thrifttown": {
+   "nombre": "Thrift Town",
+   "web": "https://thrifttownstores.com/locations/thrift-town-austin-texas/",
+   "alertas": [
+    {
+     "titulo": {
+      "es": "Programa VIP: 1 punto por cada $1; con 100 puntos, $5 de descuento en una compra de $15 o más",
+      "en": "VIP program: 1 point per $1; at 100 points, $5 off a purchase of $15 or more"
+     },
+     "url": "https://thrifttownstores.com/best-days-for-thrift-store-deals/",
+     "fuente": "th_deals"
+    },
+    {
+     "titulo": {
+      "es": "Instagram @thrifttownaustin",
+      "en": "Instagram @thrifttownaustin"
+     },
+     "url": "https://www.instagram.com/thrifttownaustin/",
+     "fuente": "th_loc"
+    },
+    {
+     "titulo": {
+      "es": "Facebook de Thrift Town Austin",
+      "en": "Thrift Town Austin on Facebook"
+     },
+     "url": "https://www.facebook.com/ThriftTownAustin/",
+     "fuente": "th_loc"
+    }
+   ]
+  },
+  "salvation": {
+   "nombre": "The Salvation Army (tiendas familiares de Austin)",
+   "web": "https://salvationarmyaustin.org/texas-austin/familystore/",
+   "alertas": [],
+   "notas": {
+    "es": "No encontramos un canal oficial de alertas que se pudiera comprobar. El 100% de las ventas de las tiendas apoya el Adult Rehabilitation Center de Austin, según su sitio.",
+    "en": "We could not verify an official alert channel. According to its site, 100% of store sales support the Austin Adult Rehabilitation Center."
+   }
+  },
+  "habitat": {
+   "nombre": "Austin Habitat for Humanity ReStore",
+   "web": "https://austinhabitat.org/restore/locations/",
+   "alertas": [
+    {
+     "titulo": {
+      "es": "ReStore Rewards: 1 punto por cada $1 y 10% de descuento en la siguiente compra al registrarte con tu correo",
+      "en": "ReStore Rewards: 1 point per $1 and 10% off your next purchase when you sign up with your email"
+     },
+     "url": "https://shopaustinrestore.com/blogs/restore-news/unlock-savings-with-restore-rewards",
+     "fuente": "hb_rewards"
+    },
+    {
+     "titulo": {
+      "es": "Instagram @atxrestore",
+      "en": "Instagram @atxrestore"
+     },
+     "url": "https://www.instagram.com/atxrestore/",
+     "fuente": "hb_loc"
+    },
+    {
+     "titulo": {
+      "es": "Blog de noticias del ReStore",
+      "en": "ReStore news blog"
+     },
+     "url": "https://shopaustinrestore.com/blogs/restore-news",
+     "fuente": "hb_rewards"
+    }
+   ],
+   "notas": {
+    "es": "Tiendas de materiales, muebles y artículos del hogar, nuevos y usados. Los descuentos por día aplican al inventario donado.",
+    "en": "Home improvement, furniture and household goods, new and used. Daily discounts apply to donated inventory."
+   }
+  },
+  "apa": {
+   "nombre": "Austin Pets Alive! Thrift",
+   "web": "https://www.austinpetsalive.org/shop/thrift",
+   "alertas": [
+    {
+     "titulo": {
+      "es": "Instagram @austinpetsalivethrift",
+      "en": "Instagram @austinpetsalivethrift"
+     },
+     "url": "https://www.instagram.com/austinpetsalivethrift/",
+     "fuente": "apa_thrift"
+    },
+    {
+     "titulo": {
+      "es": "Eventos de las tiendas",
+      "en": "Store events"
+     },
+     "url": "https://www.austinpetsalive.org/events/second-chance-saturdays-at-apa-thrift",
+     "fuente": "apa_2sat"
+    }
+   ]
+  },
+  "savers": {
+   "nombre": "Savers",
+   "web": "https://stores.savers.com/tx/",
+   "con_fines_de_lucro": true,
+   "alertas": [
+    {
+     "titulo": {
+      "es": "Ofertas por SMS: envía OFFERS al 53955",
+      "en": "SMS offers: text OFFERS to 53955"
+     },
+     "url": "https://stores.savers.com/tx/",
+     "fuente": "sv_tx"
+    },
+    {
+     "titulo": {
+      "es": "Super Savers Club: 20% de descuento en tu próxima compra cuando donas ropa y artículos del hogar",
+      "en": "Super Savers Club: 20% off your next purchase when you drop off clothing and household items"
+     },
+     "url": "https://stores.savers.com/tx/",
+     "fuente": "sv_tx"
+    }
+   ],
+   "notas": {
+    "es": "Savers es una empresa con fines de lucro: comprar en sus tiendas no apoya a ninguna organización sin fines de lucro, según su propio sitio.",
+    "en": "Savers is a for-profit company: shopping in its stores does not support a nonprofit, according to its own site."
+   }
+  }
+ },
+ "reglas": [
+  {
+   "id": "gw-mar",
+   "operador": "goodwill",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Hero Discount Tuesday: 30% de descuento",
+    "en": "Hero Discount Tuesday: 30% off"
+   },
+   "detalle": {
+    "es": "Mayores de 55, socorristas (first responders) y militares activos o retirados.",
+    "en": "Seniors 55+, first responders, and active or retired military."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "gw_tiendas",
+    "gw_sales"
+   ],
+   "porcentaje": 30,
+   "dias": [
+    2
+   ],
+   "nota": {
+    "es": "La página de descuentos solo dice \"Heroes Day 30%\"; el detalle de quién califica viene de la página principal de tiendas.",
+    "en": "The discounts page only says \"Heroes Day 30%\"; who qualifies comes from the main stores page."
+   }
+  },
+  {
+   "id": "gw-mie",
+   "operador": "goodwill",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Color Tag Day: 60% de descuento en el color de la semana",
+    "en": "Color Tag Day: 60% off the color of the week"
+   },
+   "detalle": {
+    "es": "Cada miércoles un color de etiqueta distinto tiene 60% de descuento. El color se anuncia con carteles en la tienda.",
+    "en": "Each Wednesday a different tag color is 60% off. The color is posted on signs in store."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "gw_sales"
+   ],
+   "porcentaje": 60,
+   "dias": [
+    3
+   ],
+   "nota": {
+    "es": "El color de esta semana no está publicado en el sitio: pendiente.",
+    "en": "This week's color is not published on the site: pending."
+   }
+  },
+  {
+   "id": "gw-jue",
+   "operador": "goodwill",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Kids' Day: 40% de descuento",
+    "en": "Kids' Day: 40% off"
+   },
+   "detalle": {
+    "es": "Toda la ropa, calzado y accesorios infantiles.",
+    "en": "All children's clothing, shoes and accessories."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "gw_sales"
+   ],
+   "porcentaje": 40,
+   "dias": [
+    4
+   ]
+  },
+  {
+   "id": "gw-vie",
+   "operador": "goodwill",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Furniture Friday: 50% de descuento",
+    "en": "Furniture Friday: 50% off"
+   },
+   "detalle": {
+    "es": "Muebles. La página no detalla exclusiones.",
+    "en": "Furniture. The page does not list exclusions."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "gw_sales"
+   ],
+   "porcentaje": 50,
+   "dias": [
+    5
+   ]
+  },
+  {
+   "id": "gw-bf",
+   "operador": "goodwill",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Black Friday: 50% de descuento en ropa (tiendas)",
+    "en": "Black Friday: 50% off clothing (retail stores)"
+   },
+   "detalle": {
+    "es": "Solo el 27 de noviembre de 2026. Excluye artículos nuevos con etiqueta rosa, calzado, muebles, artículos del hogar y otros artículos que no son ropa.",
+    "en": "November 27, 2026 only. Excludes pink-tagged new goods, shoes, furniture, housewares and other non-clothing items."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "gw_bf"
+   ],
+   "porcentaje": 50,
+   "fecha": "2026-11-27"
+  },
+  {
+   "id": "gw-bf-outlet",
+   "operador": "goodwill",
+   "aplica_a": "outlets",
+   "titulo": {
+    "es": "Black Friday: 50% de descuento en todo (Outlets)",
+    "en": "Black Friday: 50% off everything (Outlets)"
+   },
+   "detalle": {
+    "es": "Solo el 27 de noviembre de 2026 en los Goodwill Outlets. Excluye artículos nuevos, botanas, dulces y bebidas.",
+    "en": "November 27, 2026 only at Goodwill Outlets. Excludes new goods, snacks, candy and drinks."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "gw_bf"
+   ],
+   "porcentaje": 50,
+   "fecha": "2026-11-27"
+  },
+  {
+   "id": "tt-mar",
+   "operador": "texasthrift",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Senior Tuesday: 30% de descuento",
+    "en": "Senior Tuesday: 30% off"
+   },
+   "detalle": {
+    "es": "Mayores de 55 años, en toda la compra, con identificación.",
+    "en": "Shoppers 55+, on the entire purchase, with ID."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "tt_weekly",
+    "tt_faq"
+   ],
+   "porcentaje": 30,
+   "dias": [
+    2
+   ]
+  },
+  {
+   "id": "tt-mie",
+   "operador": "texasthrift",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Military Wednesday: 30% de descuento",
+    "en": "Military Wednesday: 30% off"
+   },
+   "detalle": {
+    "es": "Militares en servicio activo y veteranos, con identificación militar.",
+    "en": "Active-duty military and veterans, with military ID."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "tt_weekly",
+    "tt_faq"
+   ],
+   "porcentaje": 30,
+   "dias": [
+    3
+   ]
+  },
+  {
+   "id": "tt-color",
+   "operador": "texasthrift",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Etiquetas de color de la semana: 25%, 50% o 75%",
+    "en": "Weekly color tags: 25%, 50% or 75% off"
+   },
+   "detalle": {
+    "es": "Cada semana se descuentan colores de etiqueta seleccionados. Los colores cambian cada semana y se anuncian con carteles en la entrada de la tienda y por SMS y correo.",
+    "en": "Selected tag colors are discounted each week. Colors change weekly and are posted at the store entrance and sent by SMS and email."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "tt_faq"
+   ],
+   "porcentaje": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nota": {
+    "es": "Los colores de esta semana no están publicados en el sitio: pendiente.",
+    "en": "This week's colors are not published on the site: pending."
+   }
+  },
+  {
+   "id": "th-lun-mil",
+   "operador": "thrifttown",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Lunes de descuento militar",
+    "en": "Military discount Mondays"
+   },
+   "detalle": {
+    "es": "La página lo lista como promoción de los lunes y no publica el porcentaje.",
+    "en": "The page lists it as a Monday promotion and does not publish the percentage."
+   },
+   "estado": "pendiente",
+   "fuente": [
+    "th_deals"
+   ],
+   "porcentaje": null,
+   "dias": [
+    1
+   ],
+   "nota": {
+    "es": "Sin porcentaje publicado y la cadena avisa que las promociones varían por tienda. Confirmar con la tienda: 512-442-7200.",
+    "en": "No percentage published, and the chain says promotions vary by store. Confirm with the store: 512-442-7200."
+   }
+  },
+  {
+   "id": "th-lun-50",
+   "operador": "thrifttown",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Thrift Over Fifty (lunes)",
+    "en": "Thrift Over Fifty (Mondays)"
+   },
+   "detalle": {
+    "es": "Promoción para mayores de 50 los lunes. No publican el porcentaje.",
+    "en": "Promotion for shoppers over 50 on Mondays. The percentage is not published."
+   },
+   "estado": "pendiente",
+   "fuente": [
+    "th_deals"
+   ],
+   "porcentaje": null,
+   "dias": [
+    1
+   ],
+   "nota": {
+    "es": "Confirmar con la tienda: 512-442-7200.",
+    "en": "Confirm with the store: 512-442-7200."
+   }
+  },
+  {
+   "id": "th-color",
+   "operador": "thrifttown",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Etiquetas de color semanales: 30% y 50% en colores seleccionados",
+    "en": "Weekly color tags: 30% and 50% on selected colors"
+   },
+   "detalle": {
+    "es": "Es una promoción de la cadena; no encontramos los colores de Austin publicados.",
+    "en": "This is a chain-level promotion; we found no published colors for Austin."
+   },
+   "estado": "pendiente",
+   "fuente": [
+    "th_deals"
+   ],
+   "porcentaje": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nota": {
+    "es": "La cadena avisa que las promociones pueden variar por tienda.",
+    "en": "The chain says promotions may vary by store."
+   }
+  },
+  {
+   "id": "sa-mie",
+   "operador": "salvation",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Customer Appreciation Day: 50% en todos los colores de etiqueta menos uno",
+    "en": "Customer Appreciation Day: 50% off all tag colors but one"
+   },
+   "detalle": {
+    "es": "Cada miércoles. Además hay descuentos todos los días según el color de etiqueta.",
+    "en": "Every Wednesday. There are also daily sales based on tag color."
+   },
+   "estado": "tercero",
+   "fuente": [
+    "sa_yelp"
+   ],
+   "porcentaje": 50,
+   "dias": [
+    3
+   ],
+   "nota": {
+    "es": "Viene de una respuesta de la gerencia en Yelp; no la encontramos en el sitio oficial ni sabemos si aplica en ambas tiendas de Austin.",
+    "en": "From a management reply on Yelp; we did not find it on the official site, and we do not know whether it applies at both Austin stores."
+   }
+  },
+  {
+   "id": "hb-lun",
+   "operador": "habitat",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "ReStyle Monday: 50% en ropa, calzado y accesorios",
+    "en": "ReStyle Monday: 50% off clothing, shoes and accessories"
+   },
+   "detalle": {
+    "es": "Todos los lunes hasta diciembre de 2026. Excluye \"Featured Finds\".",
+    "en": "Every Monday through December 2026. Excludes Featured Finds."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "hb_restyle"
+   ],
+   "porcentaje": 50,
+   "dias": [
+    1
+   ],
+   "hasta": "2026-12-31"
+  },
+  {
+   "id": "hb-mar",
+   "operador": "habitat",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Martes de mayores: 10% en inventario donado",
+    "en": "Senior Tuesday: 10% off donated inventory"
+   },
+   "detalle": {
+    "es": "Para mayores de 55 años.",
+    "en": "For shoppers 55 and older."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "hb_rewards"
+   ],
+   "porcentaje": 10,
+   "dias": [
+    2
+   ]
+  },
+  {
+   "id": "hb-mie",
+   "operador": "habitat",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Miércoles de veteranos: 10% en inventario donado",
+    "en": "Veterans Wednesday: 10% off donated inventory"
+   },
+   "detalle": {
+    "es": "Veteranos, militares en servicio activo y socorristas.",
+    "en": "Veterans, active military and first responders."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "hb_rewards"
+   ],
+   "porcentaje": 10,
+   "dias": [
+    3
+   ]
+  },
+  {
+   "id": "hb-bf",
+   "operador": "habitat",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Black Friday: 15% en todo, más ofertas \"doorbuster\" de hasta 50%",
+    "en": "Black Friday: 15% off everything plus doorbusters up to 50% off"
+   },
+   "detalle": {
+    "es": "Solo el 27 de noviembre de 2026, en tienda y en línea.",
+    "en": "November 27, 2026 only, in store and online."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "hb_3days"
+   ],
+   "porcentaje": 15,
+   "fecha": "2026-11-27"
+  },
+  {
+   "id": "hb-sab",
+   "operador": "habitat",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Small Business Saturday: bolsa de tela gratis con tu compra",
+    "en": "Small Business Saturday: free tote bag with purchase"
+   },
+   "detalle": {
+    "es": "28 de noviembre de 2026, en cualquier ReStore, hasta agotar existencias.",
+    "en": "November 28, 2026, at any ReStore, while supplies last."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "hb_3days"
+   ],
+   "porcentaje": null,
+   "fecha": "2026-11-28"
+  },
+  {
+   "id": "hb-cyber",
+   "operador": "habitat",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Cyber Monday: 10% en compras en línea",
+    "en": "Cyber Monday: 10% off online purchases"
+   },
+   "detalle": {
+    "es": "30 de noviembre de 2026, solo en shopaustinrestore.com.",
+    "en": "November 30, 2026, online only at shopaustinrestore.com."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "hb_3days"
+   ],
+   "porcentaje": 10,
+   "fecha": "2026-11-30"
+  },
+  {
+   "id": "apa-2sab",
+   "operador": "apa",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Second Chance Saturdays: 50% en una categoría",
+    "en": "Second Chance Saturdays: 50% off one category"
+   },
+   "detalle": {
+    "es": "El segundo sábado de cada mes en las tiendas APA! Thrift, con mascotas en adopción. La categoría cambia cada mes.",
+    "en": "The second Saturday of every month at APA! Thrift stores, with adoptable pets. The category changes each month."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "apa_2sat"
+   ],
+   "porcentaje": 50,
+   "segundo_sabado": true,
+   "nota": {
+    "es": "La categoría del mes no está publicada: pendiente.",
+    "en": "The category of the month is not published: pending."
+   }
+  },
+  {
+   "id": "sv-mar",
+   "operador": "savers",
+   "aplica_a": "tiendas",
+   "titulo": {
+    "es": "Senior Tuesday: 30% de descuento",
+    "en": "Senior Tuesday: 30% off"
+   },
+   "detalle": {
+    "es": "Para mayores de 55 años. Excluye mercancía nueva (etiquetas rojas). Pueden aplicar restricciones.",
+    "en": "Must be 55+. Excludes new merchandise (red tags). Some restrictions may apply."
+   },
+   "estado": "oficial",
+   "fuente": [
+    "sv_tx"
+   ],
+   "porcentaje": 30,
+   "dias": [
+    2
+   ],
+   "nota": {
+    "es": "Es una promoción de la cadena en Texas; la tienda de Austin no está confirmada.",
+    "en": "This is a chain-level Texas promotion; the Austin store is not confirmed."
+   }
+  }
+ ],
+ "tiendas": [
+  {
+   "id": "gw-airport",
+   "operador": "goodwill",
+   "nombre": "Goodwill Airport",
+   "formato": "tienda",
+   "direccion": "836 Airport Blvd",
+   "zip": "78702",
+   "telefono": "512-389-3277",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-anderson-lane",
+   "operador": "goodwill",
+   "nombre": "Goodwill Anderson Lane",
+   "formato": "tienda",
+   "direccion": "2900 W Anderson Ln #3",
+   "zip": "78757",
+   "telefono": "512-637-7521",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-balcones",
+   "operador": "goodwill",
+   "nombre": "Goodwill Balcones",
+   "formato": "tienda",
+   "direccion": "13096 US-183 Hwy #105",
+   "zip": "78750",
+   "telefono": "512-258-5898",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-brodie-lane",
+   "operador": "goodwill",
+   "nombre": "Goodwill Brodie Lane",
+   "formato": "tienda",
+   "direccion": "9801 Brodie Ln",
+   "zip": "78748",
+   "telefono": "512-280-8037",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-chimney-corners",
+   "operador": "goodwill",
+   "nombre": "Goodwill Chimney Corners",
+   "formato": "tienda",
+   "direccion": "3910 Far W Blvd",
+   "zip": "78731",
+   "telefono": "512-795-6387",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-clock-tower",
+   "operador": "goodwill",
+   "nombre": "Goodwill Clock Tower",
+   "formato": "tienda",
+   "direccion": "7817 Clock Tower Dr",
+   "zip": "78753",
+   "telefono": "512-637-7515",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-lake-austin",
+   "operador": "goodwill",
+   "nombre": "Goodwill Lake Austin",
+   "formato": "tienda",
+   "direccion": "2411 Lake Austin Blvd",
+   "zip": "78703",
+   "telefono": "512-682-9414",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-lake-creek",
+   "operador": "goodwill",
+   "nombre": "Goodwill Lake Creek",
+   "formato": "tienda",
+   "direccion": "13776 US-183",
+   "zip": "78750",
+   "telefono": "512-681-3305",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-lamar-oaks",
+   "operador": "goodwill",
+   "nombre": "Goodwill Lamar Oaks",
+   "formato": "tienda",
+   "direccion": "4001 S Lamar Blvd",
+   "zip": "78704",
+   "telefono": "512-637-7529",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-north-lamar",
+   "operador": "goodwill",
+   "nombre": "Goodwill North Lamar",
+   "formato": "tienda",
+   "direccion": "5555 North Lamar Blvd",
+   "zip": "78751",
+   "telefono": "512-451-2306",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-oak-hill",
+   "operador": "goodwill",
+   "nombre": "Goodwill Oak Hill",
+   "formato": "tienda",
+   "direccion": "7100 US-290 Suite C",
+   "zip": "78735",
+   "telefono": "512-288-7700",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-riverside",
+   "operador": "goodwill",
+   "nombre": "Goodwill Riverside",
+   "formato": "tienda",
+   "direccion": "1819 S Pleasant Valley Rd Ste B",
+   "zip": "",
+   "telefono": "512-389-0547",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial",
+   "nota": {
+    "es": "La página oficial muestra el código postal incompleto (\"7874\").",
+    "en": "The official page shows an incomplete ZIP code (\"7874\")."
+   }
+  },
+  {
+   "id": "gw-scofield-farms",
+   "operador": "goodwill",
+   "nombre": "Goodwill Scofield Farms",
+   "formato": "tienda",
+   "direccion": "1700 W Parmer Ln #100",
+   "zip": "78727",
+   "telefono": "512-719-4119",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-south-congress",
+   "operador": "goodwill",
+   "nombre": "Goodwill South Congress",
+   "formato": "tienda",
+   "direccion": "2415 S Congress Ave",
+   "zip": "78704",
+   "telefono": "512-637-7177",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-southpark-meadows",
+   "operador": "goodwill",
+   "nombre": "Goodwill Southpark Meadows",
+   "formato": "tienda",
+   "direccion": "9111 South 1st Street",
+   "zip": "78748",
+   "telefono": "512-280-2204",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-westbank",
+   "operador": "goodwill",
+   "nombre": "Goodwill Westbank",
+   "formato": "tienda",
+   "direccion": "2814 Bee Caves Rd #2814-C",
+   "zip": "78746",
+   "telefono": "512-329-8771",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–8 p. m.; Dom 10 a. m.–7 p. m.",
+    "en": "Mon–Sat 10 am–8 pm; Sun 10 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "gw-outlet-norte",
+   "operador": "goodwill",
+   "nombre": "Goodwill Outlet Norte (Distribution Center)",
+   "formato": "outlet",
+   "direccion": "2300 Scarbrough Dr Building 5",
+   "zip": "78728",
+   "telefono": "512-844-6104",
+   "horario": {
+    "es": "Lun–Sáb 8 a. m.–8 p. m.; Dom 9 a. m.–7 p. m.",
+    "en": "Mon–Sat 8 am–8 pm; Sun 9 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial",
+   "nota": {
+    "es": "Un blog oficial de 2016 y un enlace de mapa del propio sitio mencionan 2500 Scarbrough Dr; la lista actual dice 2300 Scarbrough Dr, Building 5. Confirmar al ir.",
+    "en": "A 2016 official blog and a map link on the same site mention 2500 Scarbrough Dr; the current list says 2300 Scarbrough Dr, Building 5. Confirm before going."
+   }
+  },
+  {
+   "id": "gw-outlet-sur",
+   "operador": "goodwill",
+   "nombre": "Goodwill Outlet Sur (Resource Center)",
+   "formato": "outlet",
+   "direccion": "6505 Burleson Rd",
+   "zip": "78744",
+   "telefono": "512-681-3312",
+   "horario": {
+    "es": "Lun–Sáb 8 a. m.–8 p. m.; Dom 9 a. m.–7 p. m.",
+    "en": "Mon–Sat 8 am–8 pm; Sun 9 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "gw_tiendas",
+   "fuente": "gw_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "tt-austin",
+   "operador": "texasthrift",
+   "nombre": "Texas Thrift Austin",
+   "formato": "tienda",
+   "direccion": "8740 Research Blvd",
+   "zip": "78758",
+   "telefono": "512-380-0025",
+   "horario": {
+    "es": "Lun–Sáb 9 a. m.–9 p. m.; Dom 11 a. m.–7 p. m.",
+    "en": "Mon–Sat 9 am–9 pm; Sun 11 am–7 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "tt_austin",
+   "fuente": "tt_austin",
+   "estado": "oficial"
+  },
+  {
+   "id": "th-austin",
+   "operador": "thrifttown",
+   "nombre": "Thrift Town Austin",
+   "formato": "tienda",
+   "direccion": "5700 Manchaca Rd Suite 240",
+   "zip": "78745",
+   "telefono": "512-442-7200",
+   "horario": {
+    "es": "Lun–Sáb 9 a. m.–9 p. m.; Dom 11 a. m.–8 p. m.",
+    "en": "Mon–Sat 9 am–9 pm; Sun 11 am–8 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "th_loc",
+   "fuente": "th_loc",
+   "estado": "oficial"
+  },
+  {
+   "id": "sa-congress",
+   "operador": "salvation",
+   "nombre": "Salvation Army Family Store: S. Congress",
+   "formato": "tienda",
+   "direccion": "4216 S. Congress Ave",
+   "zip": "78745",
+   "telefono": "512-447-4044",
+   "horario": {
+    "es": "Lun–Mar 10 a. m.–7 p. m.; Mié 10 a. m.–8 p. m.; Jue–Vie 10 a. m.–7 p. m.; Sáb 10 a. m.–8 p. m. (el domingo no aparece en la fuente)",
+    "en": "Mon–Tue 10 am–7 pm; Wed 10 am–8 pm; Thu–Fri 10 am–7 pm; Sat 10 am–8 pm (Sunday is not listed in the source)"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "sa_tiendas",
+   "fuente": "sa_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "sa-research",
+   "operador": "salvation",
+   "nombre": "Salvation Army Family Store: Research Blvd",
+   "formato": "tienda",
+   "direccion": "8801 B Research Blvd",
+   "zip": "78758",
+   "telefono": "512-836-2700",
+   "horario": {
+    "es": "Lun–Mar 10 a. m.–7 p. m.; Mié 10 a. m.–8 p. m.; Jue–Vie 10 a. m.–7 p. m.; Sáb 10 a. m.–8 p. m. (el domingo no aparece en la fuente)",
+    "en": "Mon–Tue 10 am–7 pm; Wed 10 am–8 pm; Thu–Fri 10 am–7 pm; Sat 10 am–8 pm (Sunday is not listed in the source)"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "sa_tiendas",
+   "fuente": "sa_tiendas",
+   "estado": "oficial"
+  },
+  {
+   "id": "hb-benwhite",
+   "operador": "habitat",
+   "nombre": "Habitat ReStore Ben White (sur de Austin)",
+   "formato": "tienda",
+   "direccion": "500 W Ben White Blvd",
+   "zip": "78704",
+   "telefono": "512-478-2165",
+   "horario": {
+    "es": "Lun–Sáb 9 a. m.–8 p. m.; Dom 11 a. m.–6 p. m.",
+    "en": "Mon–Sat 9 am–8 pm; Sun 11 am–6 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "hb_loc",
+   "fuente": "hb_loc",
+   "estado": "oficial"
+  },
+  {
+   "id": "hb-lakecreek",
+   "operador": "habitat",
+   "nombre": "Habitat ReStore Lake Creek (noroeste de Austin)",
+   "formato": "tienda",
+   "direccion": "13804 N US-183",
+   "zip": "78750",
+   "telefono": "512-367-5795",
+   "horario": {
+    "es": "Lun–Sáb 10 a. m.–7 p. m.; Dom 11 a. m.–6 p. m.",
+    "en": "Mon–Sat 10 am–7 pm; Sun 11 am–6 pm"
+   },
+   "horario_estado": "oficial",
+   "horario_fuente": "hb_loc",
+   "fuente": "hb_loc",
+   "estado": "oficial",
+   "nota": {
+    "es": "La página de la tienda en línea muestra otro horario para este local; usamos austinhabitat.org.",
+    "en": "The online store page shows a different schedule for this location; we use austinhabitat.org."
+   }
+  },
+  {
+   "id": "apa-burnet",
+   "operador": "apa",
+   "nombre": "APA! Thrift Burnet",
+   "formato": "tienda",
+   "direccion": "5801 Burnet Rd",
+   "zip": "78756",
+   "telefono": "512-373-3099",
+   "horario": {
+    "es": "Lun–Jue 11 a. m.–6 p. m.; Vie–Sáb 10 a. m.–6 p. m.; Dom 12–6 p. m.",
+    "en": "Mon–Thu 11 am–6 pm; Fri–Sat 10 am–6 pm; Sun 12–6 pm"
+   },
+   "horario_estado": "pendiente",
+   "horario_fuente": "apa_thrift",
+   "fuente": "apa_thrift",
+   "estado": "oficial",
+   "nota": {
+    "es": "El sitio oficial escribe \"11PM–6PM\" de lunes a jueves (probable error de 11 a. m.) y KUT (2025) reportó 12–6 p. m. de domingo a jueves. Confirmar por teléfono.",
+    "en": "The official site writes \"11PM–6PM\" Monday to Thursday (likely a typo for 11 am) and KUT (2025) reported 12–6 pm Sunday to Thursday. Confirm by phone."
+   }
+  },
+  {
+   "id": "apa-oltorf",
+   "operador": "apa",
+   "nombre": "APA! Thrift Oltorf",
+   "formato": "tienda",
+   "direccion": "1409 W Oltorf St",
+   "zip": "78704",
+   "telefono": "512-386-1997",
+   "horario": {
+    "es": "Lun–Jue 11 a. m.–6 p. m.; Vie–Sáb 10 a. m.–6 p. m.; Dom 12–6 p. m.",
+    "en": "Mon–Thu 11 am–6 pm; Fri–Sat 10 am–6 pm; Sun 12–6 pm"
+   },
+   "horario_estado": "pendiente",
+   "horario_fuente": "apa_thrift",
+   "fuente": "apa_thrift",
+   "estado": "oficial",
+   "nota": {
+    "es": "Mismo problema de horario que Burnet. Confirmar por teléfono.",
+    "en": "Same hours issue as Burnet. Confirm by phone."
+   }
+  },
+  {
+   "id": "apa-51st",
+   "operador": "apa",
+   "nombre": "APA! Thrift 51st",
+   "formato": "tienda",
+   "direccion": "5102 Clarkson Ave",
+   "zip": "78751",
+   "telefono": "512-906-0303",
+   "horario": {
+    "es": "Lun–Jue 11 a. m.–6 p. m.; Vie–Sáb 10 a. m.–6 p. m.; Dom 12–6 p. m.",
+    "en": "Mon–Thu 11 am–6 pm; Fri–Sat 10 am–6 pm; Sun 12–6 pm"
+   },
+   "horario_estado": "pendiente",
+   "horario_fuente": "apa_thrift",
+   "fuente": "apa_thrift",
+   "estado": "oficial",
+   "nota": {
+    "es": "Mismo problema de horario que Burnet. Confirmar por teléfono.",
+    "en": "Same hours issue as Burnet. Confirm by phone."
+   }
+  },
+  {
+   "id": "sv-norte",
+   "operador": "savers",
+   "nombre": "Savers Norte de Austin",
+   "formato": "tienda",
+   "direccion": "5222 Burnet Rd #600",
+   "zip": "78756",
+   "telefono": "512-323-0707",
+   "horario": {
+    "es": "No verificado",
+    "en": "Not verified"
+   },
+   "horario_estado": "pendiente",
+   "horario_fuente": "sv_pdf",
+   "fuente": "sv_pdf",
+   "estado": "pendiente",
+   "nota": {
+    "es": "Aparece en un PDF oficial sin fecha, pero el localizador de Texas de Savers no mostró tiendas de Austin al consultarlo. Confirmar que sigue abierta.",
+    "en": "Listed in an undated official PDF, but Savers' Texas locator showed no Austin stores when checked. Confirm it is still open."
+   }
+  },
+  {
+   "id": "sv-sur",
+   "operador": "savers",
+   "nombre": "Savers Sur de Austin",
+   "formato": "tienda",
+   "direccion": "4001 S Lamar Blvd",
+   "zip": "78704",
+   "telefono": "512-442-8011",
+   "horario": {
+    "es": "No verificado",
+    "en": "Not verified"
+   },
+   "horario_estado": "pendiente",
+   "horario_fuente": "sv_pdf",
+   "fuente": "sv_pdf",
+   "estado": "pendiente",
+   "nota": {
+    "es": "Mismo caso que Savers Norte. Además, Goodwill Lamar Oaks figura en la misma dirección; confirmar.",
+    "en": "Same case as Savers North. Also, Goodwill Lamar Oaks is listed at the same address; confirm."
+   }
+  }
+ ]
+}
