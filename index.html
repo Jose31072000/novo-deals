@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVO DEALS | Ofertas y ahorro en Austin, Texas</title>
+<meta name="description" content="Descuentos fijos verificados de tiendas de segunda mano de Austin, con la fuente de cada dato. Savings in Austin, Texas.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b3d30">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<div id="chrome-top"></div>
+<main>
+
+<section class="hero"><div class="wrap">
+  <h1 data-l="es">Encuentra dónde ahorrar hoy en Austin.</h1>
+  <h1 data-l="en">Find where to save today in Austin.</h1>
+  <p data-l="es">NOVO DEALS reúne en un solo lugar los descuentos fijos de tiendas de segunda mano de Austin: días para mayores y militares, etiquetas de color y ventas especiales. Cada dato dice si está verificado en la fuente oficial, y te lo enlazamos.</p>
+  <p data-l="en">NOVO DEALS gathers Austin thrift stores' fixed discounts in one place: senior and military days, color tags and special sales. Every item says whether it is verified on the official source, and we link it.</p>
+  <a class="btn" href="#hoy"><span data-l="es">Ver ofertas de hoy</span><span data-l="en">See today's deals</span></a>
+  <a class="btn ghost" href="#registro"><span data-l="es">Quiero recibir avisos</span><span data-l="en">Get notified</span></a>
+</div></section>
+
+<section id="hoy"><div class="wrap">
+  <h2 data-i18n="today_title">Ofertas de hoy</h2>
+  <p class="sub" id="hoy-fecha"></p>
+  <div class="legend" id="legend-home"><span data-l="es">Estado de cada dato:</span><span data-l="en">Status of each item:</span></div>
+  <div class="grid" id="hoy-cards"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-i18n="upcoming_title">Próximas fechas</h2>
+  <div class="grid" id="prox-cards"></div>
+</div></section>
+
+<section><div class="wrap prose">
+  <h2><span data-l="es">Qué es y cómo funciona</span><span data-l="en">What it is and how it works</span></h2>
+  <ul class="steps">
+    <li class="card"><h3 data-l="es">1. Solo datos con fuente</h3><h3 data-l="en">1. Only sourced data</h3>
+      <p data-l="es">Leemos las páginas públicas de cada tienda y guardamos el enlace y la fecha en que lo comprobamos. No inventamos precios, porcentajes ni testimonios.</p>
+      <p data-l="en">We read each store's public pages and keep the link and the date we checked. We do not invent prices, percentages or testimonials.</p></li>
+    <li class="card"><h3 data-l="es">2. Tres estados claros</h3><h3 data-l="en">2. Three clear statuses</h3>
+      <p data-l="es"><b>Verificado en la fuente oficial</b>, <b>de tercero</b> (reseñas, noticias, otra plataforma) o <b>pendiente</b> (no pudimos comprobarlo). Nunca mostramos algo como confirmado si no lo está.</p>
+      <p data-l="en"><b>Verified on the official source</b>, <b>third-party</b> (reviews, news, another platform) or <b>pending</b> (we could not confirm it). We never show something as confirmed when it is not.</p></li>
+    <li class="card"><h3 data-l="es">3. Tú decides</h3><h3 data-l="en">3. You decide</h3>
+      <p data-l="es">Consulta el <a href="tiendas.html">directorio de tiendas</a> y el <a href="calendario.html">calendario semanal</a>. Si te registras, te avisaremos cuando haya nuevas funciones; puedes pedir que borremos tus datos cuando quieras.</p>
+      <p data-l="en">Browse the <a href="tiendas.html">store directory</a> and the <a href="calendario.html">weekly calendar</a>. If you sign up, we will tell you when new features arrive; you can ask us to delete your data any time.</p></li>
+  </ul>
+</div></section>
+
+<section id="registro"><div class="wrap two">
+  <div class="prose">
+    <h2><span data-l="es">Lista de espera y alertas</span><span data-l="en">Waitlist and alerts</span></h2>
+    <p data-l="es">Todavía no hay app: este sitio es la primera versión. Déjanos tu correo y te avisamos cuando haya alertas de ofertas y nuevas funciones. Es gratis y no compartimos tu correo.</p>
+    <p data-l="en">There is no app yet: this site is the first version. Leave your email and we will let you know when deal alerts and new features are ready. It is free and we do not share your email.</p>
+    <p class="privacy" data-l="es"><b>Aviso de privacidad breve.</b> Guardamos tu correo, tu código postal (opcional), tus intereses, tu idioma y de dónde llegaste (por ejemplo, un enlace con utm) para avisarte y mejorar el sitio. No vendemos tus datos ni mostramos anuncios. Puedes pedir ver, corregir o borrar tus datos escribiendo desde el correo registrado a la persona que administra NOVO DEALS. <a href="privacidad.html">Aviso completo</a>.</p>
+    <p class="privacy" data-l="en"><b>Short privacy notice.</b> We store your email, your ZIP code (optional), your interests, your language and where you came from (for example a utm link) to notify you and improve the site. We do not sell your data or show ads. You can ask to see, correct or delete your data by writing from the registered email to whoever runs NOVO DEALS. <a href="privacidad.html">Full notice</a>.</p>
+  </div>
+  <form class="wl" id="wl" onsubmit="return false" novalidate>
+    <label for="wl-email"><span data-l="es">Correo electrónico</span><span data-l="en">Email</span></label>
+    <input id="wl-email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+    <label for="wl-zip"><span data-l="es">Código postal (opcional)</span><span data-l="en">ZIP code (optional)</span></label>
+    <input id="wl-zip" type="text" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" autocomplete="postal-code" placeholder="78704">
+    <fieldset><legend><span data-l="es">¿Qué te interesa?</span><span data-l="en">What are you interested in?</span></legend>
+      <div class="checks">
+        <label><input type="checkbox" name="interes" value="segunda_mano"><span><span data-l="es">Segunda mano</span><span data-l="en">Thrift</span></span></label>
+        <label><input type="checkbox" name="interes" value="liquidaciones"><span><span data-l="es">Liquidaciones</span><span data-l="en">Clearance sales</span></span></label>
+        <label><input type="checkbox" name="interes" value="comercios_locales"><span><span data-l="es">Comercios locales</span><span data-l="en">Local businesses</span></span></label>
+        <label><input type="checkbox" name="interes" value="eventos"><span><span data-l="es">Eventos</span><span data-l="en">Events</span></span></label>
+        <label><input type="checkbox" name="interes" value="electronica"><span><span data-l="es">Electrónica</span><span data-l="en">Electronics</span></span></label>
+        <label><input type="checkbox" name="interes" value="comida"><span><span data-l="es">Comida</span><span data-l="en">Food</span></span></label>
+      </div></fieldset>
+    <label for="wl-lang"><span data-l="es">Idioma de los avisos</span><span data-l="en">Language for notices</span></label>
+    <select id="wl-lang"><option value="es">Español</option><option value="en">English</option></select>
+    <div class="hp" aria-hidden="true"><label>Sitio web<input id="wl-site" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <div class="consent"><label><input type="checkbox" id="wl-consent" required><span>
+      <span data-l="es">Acepto que NOVO DEALS guarde mi correo y mis preferencias para enviarme avisos y novedades del sitio. Puedo pedir que los borren cuando quiera.</span>
+      <span data-l="en">I agree that NOVO DEALS stores my email and preferences to send me notices and updates about the site. I can ask for them to be deleted at any time.</span></span></label></div>
+    <p><button class="btn" type="button" id="wl-btn"><span data-l="es">Unirme a la lista</span><span data-l="en">Join the list</span></button></p>
+    <div id="wl-msg" role="status" aria-live="polite"></div>
+  </form>
+</div></section>
+</main>
+<div id="chrome-bottom"></div>
+<script src="vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

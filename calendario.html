@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario semanal de descuentos | NOVO DEALS</title>
+<meta name="description" content="Descuentos por día en tiendas de segunda mano de Austin, con estado y fuente.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b3d30">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cal">
+<div id="chrome-top"></div>
+<main>
+
+<section><div class="wrap">
+  <h1><span data-l="es">Calendario de descuentos</span><span data-l="en">Discount calendar</span></h1>
+  <p class="sub" data-l="es">Calculado con las reglas de cada tienda, en hora de Austin. El color de etiqueta de la semana y otras promociones que las tiendas solo anuncian dentro del local aparecen como pendientes.</p>
+  <p class="sub" data-l="en">Computed from each store's rules, in Austin time. The weekly tag color and other promotions that stores only announce in the store are shown as pending.</p>
+  <div class="legend" id="legend-cal"></div>
+  <h2 data-i18n="week_next7">Próximos 7 días</h2>
+  <div class="week" id="week"></div>
+</div></section>
+<section><div class="wrap">
+  <h2 data-i18n="week_pattern">Patrón semanal fijo</h2>
+  <div class="tablewrap"><table class="pattern"><thead><tr>
+    <th data-i18n="col_day">Día</th><th data-i18n="col_store">Organización</th><th data-i18n="col_disc">Descuento</th><th data-i18n="col_status">Estado</th>
+  </tr></thead><tbody id="pattern-body"></tbody></table></div>
+</div></section>
+</main>
+<div id="chrome-bottom"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
